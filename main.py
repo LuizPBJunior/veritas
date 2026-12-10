@@ -10,10 +10,8 @@ print("O jogo de conhecimento católico".center(32))
 print("=" * 32)
 print(" ")
 jogador = input("Digite seu nome: ")
-limpar_tela()
 
-print("Seja bem vindo(a): ", jogador)
-limpar_tela()
+print(f"Seja bem-vindo(a): {jogador}")
 
 while True:
     resposta = input(f"{jogador}, você deseja ver as regras do jogo? ").lower()
@@ -24,5 +22,9 @@ while True:
         break
     else:
         print(f"Erro,{jogador} por gentileza, digite sim ou não.")
+
+input("Aperte Enter para continuar.")
+
+limpar_tela()
 
 print("Vamos iniciar o jogo. ")
